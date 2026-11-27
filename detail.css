@@ -1,0 +1,72 @@
+﻿:root {font-size:min(.23255814vw,.10729614dvh)}
+@media(max-width:700px){:root{font-size:.23255814vw}}
+* {box-sizing:border-box}
+body {margin:0;background:#f4f4f5;color:#191d2c;font:14rem/1.35 Arial,"PingFang SC","Microsoft YaHei",sans-serif}
+.page {width:430rem;height:100dvh;margin:auto;background:white;display:flex;flex-direction:column}
+main {min-height:0;flex:1;overflow:auto;scrollbar-width:none}
+svg {width:20rem;height:20rem;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linejoin:round;stroke-linecap:round}
+.defs {width:0;height:0;position:absolute}
+.hero {position:relative;height:430rem}
+.hero>img {width:100%;height:100%;object-fit:cover}
+nav {position:absolute;top:8rem;left:8rem;right:8rem;display:flex;gap:8rem;color:white}
+nav>* {width:28rem;height:28rem;display:grid;place-items:center;background:#28282b80;border-radius:6rem;color:inherit;text-decoration:none}
+nav a {margin-right:auto}
+.hero aside {position:absolute;right:9rem;top:152rem;padding:3rem 5rem;border-radius:4rem;background:linear-gradient(90deg,#f5852d,#ec3486);color:#ffddd1;text-align:center;font-size:12rem}
+.hero aside b {color:white}
+.hero small {position:absolute;bottom:9rem;left:50%;transform:translateX(-50%);background:#545457bf;border-radius:4rem;color:white;font-size:13rem;padding:3rem 7rem}
+.gallery {height:67rem;background:#d5d5d7;color:white;display:flex;align-items:center;gap:8rem;padding:7rem 16rem 7rem 18rem}
+.rail {display:flex;gap:7rem;overflow-x:auto;scrollbar-width:none;flex:1}
+.gallery figure,.swatch {position:relative;flex:none;margin:0;height:53rem;border-radius:7rem;background:#b3b3b5;overflow:hidden}
+.gallery figure {width:53rem;padding:2rem}
+.gallery .picked {border:1rem solid #ed7729;padding:1rem}
+.gallery img {width:49rem;height:49rem;border-radius:5rem;object-fit:cover}
+.gallery figcaption {position:absolute;bottom:4rem;left:0;width:100%;text-align:center;font-weight:bold;text-shadow:0 1rem 3rem #333}
+.swatch {display:flex;align-items:center;gap:9rem;padding:2rem 12rem 2rem 2rem;font-size:12rem}
+.gallery>span {white-space:nowrap}
+.tabs {display:flex;align-items:center;height:41rem;background:linear-gradient(110deg,#f9e3d2,#faefe5);text-align:center;font-size:16rem}
+.tabs strong {width:38%;height:100%;display:grid;place-items:center;background:white;border-top-right-radius:16rem}
+.tabs b {flex:1}
+.tabs em {display:inline-block;background:#ea762d;color:white;border-radius:3rem;padding:2rem 4rem;font:600 12rem sans-serif}
+.details {padding:11rem 18rem 14rem;position:relative;overflow:hidden}
+.price,.coupon,.vip,.service {display:flex;align-items:baseline}
+.price,.coupon {color:#e8752d}
+.price strong {font-size:29rem}
+.price span,.coupon span,.vip span,.service span {margin-left:auto}
+.price span {color:#878c9b}
+i {display:inline-block;height:11rem;border-left:1px solid currentColor;vertical-align:middle}
+.coupon {margin:5rem 0 11rem}
+.coupon span,.service span {color:#c7c9d0;font-size:22rem;line-height:17rem}
+h1 {margin:0;font-size:18rem;line-height:25rem;font-weight:600}
+.gift {position:absolute;right:18rem;bottom:55rem;display:flex;gap:2rem;align-items:center}
+.gift svg {width:15rem}
+.tags {margin-top:10rem;display:flex;gap:7rem;white-space:nowrap;overflow:auto;scrollbar-width:none}
+.tags span {padding:4rem 7rem;border:1px solid #dfd2c2;border-radius:3rem;color:#9c7046}
+.vip {align-items:center;border-top:10rem solid #f6f6f8;background:#f4e9d7;height:45rem;padding:0 18rem;white-space:nowrap;color:#352d26}
+.vip small {background:#40362b;color:#ead8bf;border-radius:2rem;padding:2rem 1rem;margin-right:3rem;font-size:9rem}
+.service {height:39rem;align-items:center;gap:7rem;margin:0 18rem;border-bottom:1px solid #eee}
+.service i {color:#cecfd3}
+footer {height:93rem;flex:none;display:flex;align-items:flex-start;gap:3rem;padding:7rem 9rem 0;border-top:1px solid #eee;background:white}
+footer>div {width:45rem;display:grid;justify-items:center;gap:2rem;position:relative;color:#858997}
+footer svg {width:23rem;height:24rem;color:#191d2c}
+footer small {position:absolute;top:-1rem;right:6rem;background:white;color:#191d2c;font:bold 8rem Arial}
+footer section {flex:1;display:flex;height:44rem;border-radius:7rem;overflow:hidden;margin-left:2rem}
+button {width:50%;border:0;background:linear-gradient(105deg,#f7ce43,#f5a338);color:white;font:600 16rem sans-serif}
+button+button {background:linear-gradient(105deg,#ee8930,#ea5627)}
+.slides {height:100%;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.slides img {flex:0 0 100%;width:100%;height:100%;object-fit:cover;scroll-snap-align:start}
+.step {position:absolute;top:50%;width:26rem;height:32rem;transform:translateY(-50%);border-radius:5rem;color:white;background:#30303870;font-size:24rem;cursor:pointer}
+.step:disabled {visibility:hidden}
+.prev {left:8rem}
+.next {right:8rem}
+.hero aside,.hero small {pointer-events:none}
+.rail button {width:auto;flex:0 0 auto;display:flex;align-items:center;gap:5rem;padding:2rem 6rem 2rem 2rem;border:1rem solid transparent;background:#b5b5b8;color:#fff;border-radius:6rem;font-size:12rem;cursor:pointer}
+.rail button[aria-pressed=true] {border-color:#ea752c;background:#89898e}
+.more-info {padding:0 18rem 18rem;border-top:9rem solid #f5f5f6}
+.more-info h2 {margin:0;padding:17rem 0 9rem;font-size:17rem}
+.more-info dl {display:grid;grid-template-columns:75rem 1fr;margin:0;background:#fafafa;padding:9rem;gap:6rem}
+.more-info dt,.muted {color:#727681}
+.more-info dd,.more-info p {margin:0}
+.more-info figure {margin:0 0 14rem;background:#f7f7f7}
+.more-info figcaption {padding:10rem;font-size:16rem;font-weight:600}
+.more-info figure img {display:block;width:100%;height:auto}
+.more-info summary {cursor:pointer}

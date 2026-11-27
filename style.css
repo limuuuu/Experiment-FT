@@ -1,0 +1,45 @@
+﻿:root {font-size:min(.23255814vw,.10729614dvh)}
+@media(max-width:700px){:root{font-size:.23255814vw}}
+* {box-sizing:border-box}
+body {margin:0;background:#f4f4f5;font:14rem/1.25 Arial,"PingFang SC","Microsoft YaHei",sans-serif;color:#191d2c}
+.phone {width:430rem;height:100dvh;margin:auto;display:flex;flex-direction:column;overflow:hidden;background:#f6f6f7}
+header,footer {flex:none}
+header {background:linear-gradient(115deg,#fcf0e4,#fbede4)}
+.symbols {position:absolute;width:0;height:0;overflow:hidden}
+svg {fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.channels {display:flex;align-items:center;justify-content:space-between;padding:0 17rem;height:39rem;color:#302332;font-size:18rem;white-space:nowrap}
+.channels strong {position:relative;align-self:stretch;display:grid;place-items:center;padding:0 9rem;color:#e76529;background:white;border-radius:8rem 8rem 0 0;font-size:20rem}
+.channels strong::after {content:"";position:absolute;bottom:-2rem;width:17rem;height:5rem;border-bottom:3rem solid #e6632b;border-radius:50%}
+.channels small {vertical-align:2rem;margin-left:2rem;padding:2rem 3rem;background:#eb692e;color:white;border-radius:4rem;font-size:12rem;font-weight:bold}
+.search-area {height:50rem;padding:7rem 10.5rem 3rem;background:white;border-radius:5rem 5rem 0 0}
+.search {height:40rem;border:1.7rem solid #e4632b;border-radius:12rem;display:flex;align-items:center;padding:1rem 2rem}
+.scan {width:49rem;height:24rem;color:#eb792c}
+.search input {min-width:0;width:160rem;padding:0 0 0 9rem;border:0;border-left:1rem solid #ddd;color:inherit;background:transparent;font:600 17rem/21rem Arial,"Microsoft YaHei",sans-serif}
+.search em {background:#fcf0e8;color:#df6930;border-radius:3rem;padding:1rem 3rem;font:11rem/14rem sans-serif}
+.camera {margin:0 12rem 0 auto;width:25rem;height:25rem;color:#a2abb7}
+button {border:0;border-radius:8rem;background:#e76529;color:white;height:34rem;width:77rem;font:bold 18rem sans-serif}
+main {flex:1;min-height:0;overflow-y:auto;scrollbar-width:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:9.33rem;padding:0 9.33rem}
+.column {display:grid;gap:9.33rem;min-width:0}
+.card {overflow:hidden;border-radius:7rem;background:white}
+.card img {display:block;width:100%;height:auto;border-radius:6rem}
+.info {height:86.33rem;padding:12rem 9.5rem 5rem;overflow:hidden;white-space:nowrap}
+h2 {margin:0;font-size:15rem;line-height:20rem;font-weight:600;overflow:hidden}
+h2 label {color:#da374b;font-weight:700}
+.tag,.offer {font-size:13.5rem;line-height:20rem;margin-top:2rem;color:#ae7537}
+.tag b {display:inline-grid;place-items:center;width:10rem;height:11rem;background:#af7436;color:white;border-radius:65% 65% 45% 45%;font:bold 8rem Arial}
+.price,.offer {color:#e87930}
+.price {margin-top:4rem;font-size:13.5rem;line-height:24rem}
+.price strong {font-size:20rem;letter-spacing:-.6rem}
+.price small {font-size:16rem}
+.price sup {vertical-align:baseline;font-size:11rem;font-weight:600}
+.price span {color:#5b6274}
+.offer span {color:#5fa545}
+.previous {height:54.33rem;padding:0 9.5rem;border-radius:0 0 7rem 7rem}
+.previous .tag b {border-radius:3rem}
+footer {height:83rem;background:linear-gradient(115deg,#faecec,#f6efeb 48%,#dfdcd6)}
+footer nav {display:flex;justify-content:space-around;padding-top:6rem}
+footer nav div {position:relative;width:20%;display:flex;flex-direction:column;align-items:center;gap:3rem;font-size:11rem}
+footer svg {height:24rem;width:24rem;color:#171619}
+.home svg {width:40rem;height:40rem;padding:7rem;border-radius:50%;color:white;background:linear-gradient(110deg,#ef9a27,#ec6226)}
+footer em {position:absolute;top:-5rem;left:56%;background:#df652d;border:1rem solid white;color:white;border-radius:50%;font:11rem/16rem Arial;width:17rem;text-align:center}
+.card .catalog-photo { aspect-ratio: 1; object-fit: contain; background: #f5f4f2; }
